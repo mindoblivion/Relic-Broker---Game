@@ -1,0 +1,6 @@
+{
+  "name": "Relic Broker",
+  "description": "A 3D restoration workshop game where you clean ancient relics and sell them.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
